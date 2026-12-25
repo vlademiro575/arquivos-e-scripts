@@ -38,5 +38,3 @@ Por exemplo, para acompanhar um log enquanto edita um script, abra o script no V
 ## Mouse e histórico
 
 A opção `mouse on` permite selecionar painéis com um clique e arrastar suas bordas para redimensioná-los. A combinação `Ctrl` + rolagem para cima entra no modo de cópia para consultar o histórico. Use `q` para sair desse modo.
-
-**Atenção:** a regra `WheelUpPane` termina com uma aspa tipográfica (`’`) no lugar da aspa simples reta (`'`) que deveria fechar o comando interno. Isso pode causar erro ao rolar para cima. Se ocorrer, corrija a aspa na cópia local e recarregue a configuração.
